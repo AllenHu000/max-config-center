@@ -29,6 +29,10 @@
  */
 function Conf_Local() {
     return {
+        // app logo using for brand（size limit <= 256*256） 应用logo，尺寸不大于256*256
+        "SYS.APP_LOGO": max.envVar.getValue('SYS_APP_LOGO'),
+        "SYS.APP_LOGO_DARK": max.envVar.getValue('SYS_APP_LOGO_OFFLINE'),
+
         /**** Cashier UI  ****/
         // layout display type of cashier 收银台布局形式
         "CHECKOUT.UI_LAYOUT_TYPE": 'GRAPH',  // GRAPH（卡片）LIST（列表）
@@ -574,10 +578,6 @@ function Conf_Local() {
         // store avatar using for ticket 店铺头像
         "STORE.STORE_AVATAR": "",
         "STORE.STORE_AVATAR_BASE64": "",
-
-        // app logo using for brand（size limit <= 256*256） 应用logo，尺寸不大于256*256
-        "SYS.APP_LOGO": max.envVar.getValue('SYS_APP_LOGO'),
-        "SYS.APP_LOGO_DARK": max.envVar.getValue('SYS_APP_LOGO_OFFLINE'),
 
         // whether enable tax module 是否启用税费
         "TAX.TAX_ENABLE": true,

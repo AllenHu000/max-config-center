@@ -30,11 +30,12 @@
 function Conf_Universal() {
     return {
         // "SYS.APP_NAME": 'App Name',
-        // "SYS.APP_LOGO": 'https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png',
-        // "SYS.APP_LOGO_DARK": 'https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png',
+        // app logo using for brand（size limit <= 256*256） 应用logo，尺寸不大于256*256
+        "SYS.APP_LOGO": max.envVar.getValue('SYS_APP_LOGO'),
+        "SYS.APP_LOGO_DARK": max.envVar.getValue('SYS_APP_LOGO_OFFLINE'),
 
         // theme 主题
-        "SYS.THEME": max.envVar.getValue('SYS_THEME') || {
+        "SYS.THEME": {
             // Colors 主色调
             primaryColor: "#ff6000",            // primary-50
             primaryDisabledColor: "#ffbf99",    // primary-80

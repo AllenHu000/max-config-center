@@ -54,11 +54,20 @@ ConfigCenter.batchPush([{ key: 'CHECKOUT.PRODUCT_ITEM_AUTO_MERGE_ENABLE', value:
 - 税 TAX
 - 会员 MEMBER
 - 设备 IOT
+- 票据 RECEIPT
+- 门店 STORE
 - 支付 PAYMENT
-- 经营设置 SETTING
-- 语音 VOICE
+- 增值费 FEE
+- 渠道管理 CHANNEL
+- 个人中心 PERSONAL
+- 消息中心 MESSAGE
 - 账号 ACCOUNT
+- 交接班 SHIFT
+- 挂单 HANGUP
 - 国际化 I18N
+- 主题 THEME
+- 货币 CURRENCY
+- 其他 OTHER
 
 ## 配置一览
 
@@ -181,6 +190,7 @@ ConfigCenter.batchPush([{ key: 'CHECKOUT.PRODUCT_ITEM_AUTO_MERGE_ENABLE', value:
 | TAX.TAXATION_MODE                                     | √    | √    | √    |         | √        |         |
 | TAX.TAX_TAG                                           | √    | √    |      |         |          |         |
 | TAX.TAX_ENABLE                                        |      |      |      |         |          |         |
+| TAX.INVOICE_ENABLE                                    |      |      |      |         |          |         |
 | TAX.TAX_LIST                                          |      |      |      |         |          |         |
 | TAX.PRODUCT_PRICE_INCLUDE_TAX_ENABLE                  |      |      |      |         |          |         |
 | VOICE.AIVOICE_DEFAULT_LANG                            | √    | √    | √    |         |          |         |
