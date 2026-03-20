@@ -156,6 +156,7 @@ ConfigCenter.batchPush([{ key: 'CHECKOUT.PRODUCT_ITEM_AUTO_MERGE_ENABLE', value:
 | IOT.SUPPORT_PRINTER_MODEL                             | √    | √    |      |         |          |         |
 | MEMBER.MEMBER_ENABLE                                  | √    | √    | √    |         |          |         |
 | MEMBER.MEMBER_PHONE_PREFIX                            |      |      | √    |         |          |         |
+| MEMBER.MEMBER_PHONE_PREFIX_SUPPORT_LIST               |      |      | √    |         |          |         |
 | MEMBER.MEMBER_DEPOSIT_OFFLINE_SUPPORT                 |      |      |      |         |          |         |
 | MEMBER.MEMBER_DEPOSIT_SUPPORT                         |      |      |      |         |          |         |
 | MEMBER.MEMBER_PROMOTION_SUPPORT                       |      |      |      |         |          |         |

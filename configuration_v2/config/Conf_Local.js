@@ -157,6 +157,8 @@ function Conf_Local() {
         "MEMBER.MEMBER_ENABLE": false,
         // whether support member deposit whene offline 离线是否支持会员充值 crm_deposit_config
         "MEMBER.MEMBER_DEPOSIT_OFFLINE_SUPPORT": false,
+        // dial code list for member phone prefix; intended for kiosk (自助) only — other terminals should ignore or treat as empty
+        "MEMBER.MEMBER_PHONE_PREFIX_SUPPORT_LIST": [{ dialCode: '60' }, { dialCode: '62' }, { dialCode: '86' }],
 
 
         "PAYMENT.ONLINE_PAYMENT_TYPE": ["CARD", "QR", "ONLINE"],
